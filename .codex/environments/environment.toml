@@ -1,0 +1,10 @@
+version = 1
+name = "Assetto Treno"
+
+[setup]
+script = ""
+
+[[actions]]
+name = "Offline tests"
+icon = "test"
+command = "luajit tests/motion.lua && luajit tests/collision.lua && luajit tests/route.lua && luajit tests/scene.lua && python3 -B -m unittest discover -s tests -v"
