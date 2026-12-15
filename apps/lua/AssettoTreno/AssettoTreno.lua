@@ -3,6 +3,7 @@ local Motion = require('motion')
 local Mesh = require('mesh')
 local Train = require('train')
 local Rails = require('rails')
+local Collision = require('collision')
 
 local session, message
 local accent = rgbm(0.35, 0.84, 1, 1)
@@ -13,6 +14,7 @@ local function release()
   if not session then return end
   local old = session
   session = nil
+  if old.collision then old.collision:dispose() end
   if old.parked then physics.setCarNoInput(false) end
   if old.camera then old.camera:dispose() end
   if old.trainRoot then old.trainRoot:dispose() end
@@ -29,7 +31,8 @@ local function reason(t)
     return 'Choose offline Practice.'
   end
   if sim.isInMainMenu then return 'Press Drive first.' end
-  if math.abs(ac.getCar(0).speedKmh) > 1 then
+  -- A train impact can move even a parked player car.
+  if not (t and t.parked and t.collision) and math.abs(ac.getCar(0).speedKmh) > 1 then
     return 'Park the car before driving the train.'
   end
 end
@@ -48,6 +51,10 @@ local function spawn(t)
   t.trainRoot = Mesh.node(ac.findNodes('trackRoot:yes'), 'FLIRT')
   t.rails = Rails.new(t.railRoot, t.route)
   t.train = Train.new(t.trainRoot, Mesh, t.rails)
+  local unavailable
+  t.collision, unavailable = Collision.new(t.train)
+  t.reset = true
+  if not t.collision then ac.log('Assetto Treno collisions disabled: ' .. tostring(unavailable)) end
   ac.log(string.format('Assetto Treno ready: %s, %.1f m, %s', ac.getTrackFullID(),
     t.route.length, t.route.source))
 end
@@ -74,6 +81,15 @@ local function advance(t)
   local station = m:renderStation()
   t.rails:update(station)
   t.train:update(t.route, station)
+  if t.collision then
+    local success, err = pcall(t.collision.update, t.collision, t.train, dt, t.reset)
+    t.reset = false
+    if not success then
+      t.collision:dispose()
+      t.collision = nil
+      ac.log('Assetto Treno collisions disabled: ' .. tostring(err))
+    end
+  end
   local pos, forward, up = t.train:cab()
   local camera = t.camera.transform
   if t.view == 2 then
@@ -173,8 +189,9 @@ function script.windowMain()
   if ui.button('V   ' .. views[t.view], vec2(135, 28)) then t.view = t.view % #views + 1 end
   ui.sameLine()
   if ui.button('Reset train', vec2(137, 28)) then
-    t.motion = Motion.new(t.route)
+    t.motion, t.reset = Motion.new(t.route), true
   end
   if ui.button('Return to car', vec2(280, 28)) then release() end
-  if m.autoBrake then ui.textColored('Reset to start another run.', warning) end
+  ui.textColored(m.autoBrake and 'Reset to start another run.' or
+    (t.collision and 'Train collisions on' or 'Visual only • Collisions off'), t.collision and accent or warning)
 end
