@@ -1,0 +1,26 @@
+# Python tools and soundtrack renderer
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local track data and generated media
+*.ai
+*.kn5
+*.wav
+/trailer/*.mp4
+!/trailer/Assetto-Treno.mp4
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Keep the shared test action, leave local Codex state out
+/.codex/*
+!/.codex/environments/
+/.codex/environments/*
+!/.codex/environments/environment.toml
