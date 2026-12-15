@@ -8,13 +8,14 @@ local Collision = require('collision')
 local session, message
 local accent = rgbm(0.35, 0.84, 1, 1)
 local warning = rgbm(1, 0.58, 0.34, 1)
-local views = {'Front', 'Cab', 'Chase', 'Overview', 'Wheels'}
+local views = {'Front', 'Cab', 'Chase', 'Overview', 'Wheels', 'Pursuit'}
 
 local function release()
   if not session then return end
   local old = session
   session = nil
   if old.collision then old.collision:dispose() end
+  if old.autopilot then physics.setCarAutopilot(false) end
   if old.parked then physics.setCarNoInput(false) end
   if old.camera then old.camera:dispose() end
   if old.trainRoot then old.trainRoot:dispose() end
@@ -27,10 +28,20 @@ function script.windowOnHide() release() end
 local function reason(t)
   local sim = ac.getSim()
   if sim.isOnlineRace or sim.isReplayActive then return 'Choose an offline session.' end
-  if sim.raceSessionType ~= ac.SessionType.Practice then
-    return 'Choose offline Practice.'
+  local race = sim.raceSessionType == ac.SessionType.Race
+  if not race and sim.raceSessionType ~= ac.SessionType.Practice then
+    return 'Choose offline Practice or a Monza race.'
   end
   if sim.isInMainMenu then return 'Press Drive first.' end
+  if race then
+    if ac.getTrackID() ~= 'monza' or sim.carsCount < 2 then return 'Choose modern Monza with AI opponents.' end
+    if not physics.allowed() then return 'Grid runs require CSP physics access.' end
+    if sim.isSessionFinished or not t and (ac.getCar(0).lapCount > 0 or ac.getCar(0).splinePosition > 0.12) then
+      return 'Restart the race for a grid run.'
+    end
+    return
+  end
+  if t and t.race then return 'Race ended.' end
   -- A train impact can move even a parked player car.
   if not (t and t.parked and t.collision) and math.abs(ac.getCar(0).speedKmh) > 1 then
     return 'Park the car before driving the train.'
@@ -40,10 +51,13 @@ end
 local function spawn(t)
   t.route = Route.build()
   t.motion = Motion.new(t.route)
+  if t.race then
+    t.motion.s, t.motion.previous, t.motion.v = 655, 655, 160/3.6
+  end
   local camera, err = ac.grabCamera('Assetto Treno')
   assert(camera, err or 'Could not acquire camera')
   t.camera = camera
-  if physics.allowed() then
+  if not t.race and physics.allowed() then
     physics.setCarNoInput(true)
     t.parked = true
   end
@@ -52,11 +66,26 @@ local function spawn(t)
   t.rails = Rails.new(t.railRoot, t.route)
   t.train = Train.new(t.trainRoot, Mesh, t.rails)
   local unavailable
-  t.collision, unavailable = Collision.new(t.train)
+  t.collision, unavailable = Collision.new(t.train, t.race)
   t.reset = true
   if not t.collision then ac.log('Assetto Treno collisions disabled: ' .. tostring(unavailable)) end
   ac.log(string.format('Assetto Treno ready: %s, %.1f m, %s', ac.getTrackFullID(),
     t.route.length, t.route.source))
+end
+
+local function gridClear()
+  -- Wait for the field, but don't let a stalled starter hold the train
+  -- forever. Keep the entire 77 m set plus a buffer clear at insertion.
+  local n, ahead = ac.getSim().carsCount, 0
+  for i = 0, n-1 do
+    local car = ac.getCar(i)
+    if car.isActive and not car.isInPitlane then
+      local progress = car.splinePosition
+      if progress >= 0.095 and progress < 0.12 then return false end
+      if progress >= 0.12 and progress < 0.35 then ahead = ahead+1 end
+    end
+  end
+  return ahead >= math.ceil(n*0.7)
 end
 
 local function advance(t)
@@ -67,6 +96,14 @@ local function advance(t)
     return
   end
   local dt = ac.getSim().isPaused and 0 or math.min(ac.getGameDeltaT(), 0.25)
+  if t.waiting then
+    t.waiting = t.waiting + dt
+    if t.waiting > 55 then error('Grid did not clear. Restart the race.') end
+    if dt <= 0 or not gridClear() then return end
+    t.waiting = nil
+    spawn(t)
+    dt = 0
+  end
   local m = t.motion
   if dt > 0 then
     if not ac.getUI().wantCaptureKeyboard then
@@ -111,6 +148,9 @@ local function advance(t)
       target = mid + cameraUp*1.8
       eye = target + cameraUp*57 + across*5 + tangent*4
       cameraUp = across*-1
+    elseif t.view == 6 then
+      eye = pos - forward*12 - side*6 + up*4
+      target = pos + forward*9
     elseif t.view == 5 then
       local joint = t.train.bogies[2]
       local f, u = joint:getLook(), joint:getUp()
@@ -127,9 +167,18 @@ end
 
 local function start()
   message = nil
-  local t = {view = 1}
+  local race = ac.getSim().raceSessionType == ac.SessionType.Race
+  local t = {view = race and 6 or 1, race = race}
   session = t
-  spawn(t)
+  if race then
+    t.waiting = 0
+    if not ac.getCar(0).isAIControlled then
+      physics.setCarAutopilot(true)
+      t.autopilot = true
+    end
+  else
+    spawn(t)
+  end
   advance(t)
 end
 
@@ -157,18 +206,25 @@ function script.windowMain()
   ui.textColored('SRBIJAVOZ    /    FLIRT 3    /    413', accent)
   ui.separator()
   if not session then
-    ui.textWrapped('Drive the train along the racing line. Keep the car parked and in neutral.')
+    local race = ac.getSim().raceSessionType == ac.SessionType.Race
+    ui.textWrapped(race and 'Start during the countdown. AI drives your car. Join the pack at 160 km/h.' or
+      'Drive the train along the racing line. Keep the car parked and in neutral.')
     ui.text('U / K    Increase / decrease handle')
     ui.text('O        Coast')
     ui.text('B        Emergency brake')
     ui.text('V        Change camera')
     local blocked = reason()
     if blocked then ui.textWrapped(blocked)
-    elseif ui.button('Start train', vec2(280, 34)) then guarded(start) end
+    elseif ui.button(race and 'Chase grid' or 'Start train', vec2(280, 34)) then guarded(start) end
     if message then ui.textWrapped(message) end
     return
   end
 
+  if session.waiting then
+    ui.textWrapped('AI driving. Waiting for space behind the pack.')
+    if ui.button('Cancel grid run', vec2(280, 28)) then release() end
+    return
+  end
   local t, m = session, session.motion
   ui.pushFont(ui.Font.Title)
   ui.text(string.format('%5.1f km/h', m.v * 3.6))
@@ -187,8 +243,8 @@ function script.windowMain()
   if ui.button('U   +', vec2(80, 28)) then m.notch = math.min(4, m.notch+1) end
   if ui.button('B   Emergency brake', vec2(280, 28)) then m.notch = -5 end
   if ui.button('V   ' .. views[t.view], vec2(135, 28)) then t.view = t.view % #views + 1 end
-  ui.sameLine()
-  if ui.button('Reset train', vec2(137, 28)) then
+  if not t.race then ui.sameLine() end
+  if not t.race and ui.button('Reset train', vec2(137, 28)) then
     t.motion, t.reset = Motion.new(t.route), true
   end
   if ui.button('Return to car', vec2(280, 28)) then release() end

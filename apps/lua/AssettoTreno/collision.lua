@@ -43,6 +43,46 @@ local function push(self, node, index)
   end
 end
 
+-- A tightly queued field can pinch a car between the moving nose and
+-- the next row. Deflect it toward the nearer side on actual contact.
+-- Limit extreme solver impulses briefly, only on cars the train touched.
+local function gridContact(self, node, i, index)
+  if not self.active or not index or index < 0 or not self.velocity then return end
+  local car = ac.getCar(index)
+  if not car or car.isInPitlane then return end
+  local f, u = node:getLook(), node:getUp()
+  local side = u:cross(f,vec3()):normalize()
+  local delta = car.position-node:getPosition()
+  local lateral = delta:dot(side)
+  local outward = lateral < 0 and side*(-1) or side
+  local speed, v = self.velocity:dot(f), car.velocity
+  self.contacts[index] = 0.35
+  if i == 1 and delta:dot(f) > 3 and speed > 0.1 then
+    v = v + f*math.max(0, speed*1.03-v:dot(f))
+    v = v + outward*math.max(0, speed*0.26-v:dot(outward))
+  else
+    v = v + outward*math.max(0, 3-v:dot(outward))
+  end
+  physics.setCarVelocity(index, v-u*v:dot(u))
+end
+
+local function settle(self, dt)
+  for index, left in pairs(self.contacts) do
+    local car = ac.getCar(index)
+    if not car or car.isInPitlane or left <= dt then
+      self.contacts[index] = nil
+    else
+      self.contacts[index] = left-dt
+      local v = car.velocity
+      local sq = v.x*v.x+v.z*v.z
+      if sq > 55*55 or math.abs(v.y) > 4 then
+        local scale = sq > 55*55 and 55/math.sqrt(sq) or 1
+        physics.setCarVelocity(index, vec3(v.x*scale,math.max(-4,math.min(4,v.y)),v.z*scale))
+      end
+    end
+  end
+end
+
 local function build(self, train)
   assert(physics and physics.allowed and physics.allowed(), 'CSP physics access unavailable')
   assert(physics.RigidBody and physics.Collider and physics.Collider.Box, 'CSP colliders unavailable')
@@ -51,15 +91,17 @@ local function build(self, train)
     local body = assert(physics.RigidBody(shapes(train, i), 32000, vec3(), true, false),
       'Cannot create carriage collider')
     self.bodies[i] = body
-    if i == 1 and body.onCollision and physics.setCarVelocity then
+    if self.contacts and body.onCollision and physics.setCarVelocity then
+      body:onCollision(function(index) gridContact(self, train.bodies[i], i, index) end)
+    elseif i == 1 and body.onCollision and physics.setCarVelocity then
       body:onCollision(function(index) push(self, train.bodies[1], index) end)
     end
     body:setSemiDynamic(true, false) -- never switch to free dynamics on contact
   end
 end
 
-function Collision.new(train)
-  local self = setmetatable({bodies = {}, last = {}, zero = vec3()}, Collision)
+function Collision.new(train, race)
+  local self = setmetatable({bodies = {}, last = {}, contacts = race and {} or nil, zero = vec3()}, Collision)
   local ok, err = pcall(build, self, train)
   if ok then return self end
   self:dispose()
@@ -68,6 +110,9 @@ end
 
 function Collision:update(train, dt, reset)
   local estimate = self.active and not reset and dt > 0 and dt <= 0.25
+  if self.contacts then
+    if reset then self.contacts = {} elseif estimate then settle(self,dt) end
+  end
   for i, body in ipairs(self.bodies) do
     local node = train.bodies[i]
     local pos = node:getPosition()

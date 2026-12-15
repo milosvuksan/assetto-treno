@@ -107,3 +107,31 @@ hit(0)
 assert(not pushed)
 assert(disposed == created)
 print('Collision setup, geometry, transform sync, reset and disposal passed')
+
+-- A nose impact in a pack needs lateral separation as well as a push.
+-- Only recently touched cars get a short correction for extreme impulses.
+for i=2,4 do
+  train.bodies[i].getLook = train.bodies[1].getLook
+  train.bodies[i].getUp = train.bodies[1].getUp
+end
+local race = assert(Collision.new(train,true))
+race:update(train,1/60,true)
+train.bodies[1].x=train.bodies[1].x+40/60
+race:update(train,1/60,false)
+car.position=train.bodies[1]:getPosition()+vec3(6,0,0.3)
+car.velocity=vec3(3,0,0)
+race.bodies[1].hit(0)
+assert(pushed:distance(vec3(41.2,0,10.4))<1e-6)
+car.velocity=vec3(120,-20,0)
+race:update(train,1/60,false)
+assert(pushed:distance(vec3(55,-4,0))<1e-6)
+pushed=nil
+race:update(train,0.1,true)
+race:update(train,0.1,false)
+assert(not pushed)
+car.isInPitlane=true
+race.bodies[4].hit(0)
+assert(not pushed)
+race:dispose()
+assert(disposed == created)
+print('Grid contact, lateral deflection, speed limit and reset passed')

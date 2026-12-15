@@ -159,3 +159,49 @@ if arg[1] then
     if layout == 'monza' then assert(result.angle > 39 and result.gap > 0.2) end
   end
 end
+
+-- Race mode must not park the player on a live grid. Simulate a failed
+-- starter, a car in the insertion zone and a fully moving field.
+sim.raceSessionType, sim.carsCount, ac.SessionType.Race = 3, 26, 3
+local cars, autopilot = {}, false
+for i=0,25 do
+  cars[i]={isActive=true, lapCount=0, splinePosition=0.04, speedKmh=0}
+end
+ac.getCar=function(i) return cars[i] end
+ac.getTrackID=function() return 'monza' end
+physics.setCarAutopilot=function(value) autopilot=value end
+click='Chase grid'
+sim.isOnlineRace=true
+script.windowMain()
+assert(not autopilot)
+sim.isOnlineRace,sim.isReplayActive=false,true
+script.windowMain()
+assert(not autopilot)
+sim.isReplayActive=false
+script.windowMain()
+assert(autopilot and not parked)
+local count=#bodies
+script.update(0.1)
+assert(#bodies==count)
+for i=0,23 do cars[i].splinePosition=0.15 end
+cars[24].splinePosition=0.11
+script.update(0.1)
+assert(#bodies==count)
+cars[24].splinePosition=0.13
+script.update(0.1)
+assert(#bodies==count+4 and autopilot and not parked, lastLog)
+local nose=bogies[#bogies-4]
+local start=nose.p
+script.update(0.1)
+assert(nose.p:distance(start)>3.9)
+click='Return to car'
+script.windowMain()
+assert(not autopilot and chunks==0)
+cars[0].splinePosition=0.03
+cars[0].isAIControlled=true
+click='Chase grid'
+script.windowMain()
+assert(not autopilot)
+script.windowOnHide()
+assert(not autopilot)
+print('Offline grid, occupancy check, rolling start and AI handover passed')
