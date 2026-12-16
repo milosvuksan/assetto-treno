@@ -1,0 +1,252 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Inter Display Black,100,&H00FFFFFF,&H00FFFFFF,&H0015100A,&H9015100A,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:03.32,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:00.24,0:00:03.25,Type,,0,0,0,,{\an7\pos(112,855)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:00.24,0:00:03.25,Type,,0,0,0,,{\an7\pos(129,855)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:00.29,0:00:03.25,Type,,0,0,0,,{\an4\pos(180,870)\fnInter\b800\fs36\fsp4\1c&HF3F7F6&\shad2\fad(100,145)}MONZA     /     26 CARS
+Dialogue: 1,0:00:10.00,0:00:13.55,Type,,0,0,0,,{\an7\pos(0,110)\1c&H170D07&\alpha&H3E&\fad(190,0)\p1}m 0 0 l 1920 0 1920 860 0 860
+Dialogue: 5,0:00:10.22,0:00:13.38,Type,,0,0,0,,{\an5\pos(960,411)\fnInter\b800\fs43\fsp11\1c&HF3F7F6&\fad(160,90)}ASSETTO CORSA
+Dialogue: 5,0:00:10.52,0:00:13.45,Type,,0,0,0,,{\an5\pos(960,556)\fnInter Display\b900\i1\fs190\fsp-6\1c&HFFFFFF&\fscx108\fscy108\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(32,70)}WHAT’S MISSING?
+Dialogue: 2,0:00:10.87,0:00:13.45,Type,,0,0,0,,{\an7\pos(867,688)\1c&H4B30FF&\alpha&H00&\fscx0\t(0,180,\fscx100)\fad(50,100)\p1}m 5 0 l 185 0 180 11 0 11
+Dialogue: 3,0:00:18.00,0:00:18.14,Type,,0,0,0,,{\an7\pos(0,110)\1c&HEBF9FF&\alpha&H78&\fad(0,124)\p1}m 0 0 l 1920 0 1920 860 0 860
+Dialogue: 5,0:00:24.00,0:00:25.94,Type,,0,0,0,,{\an5\pos(960,540)\fnInter Display\b900\i1\fs297\fsp-9\1c&H4B30FF&\fscx155\fscy155\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(32,70)\t(320,385,\1c&HFFFFFF&)}A TRAIN.
+Dialogue: 10,0:00:25.87,0:00:26.13,Type,,0,0,0,,{\an7\move(-510,110,2250,110)\1c&HF3F7F6&\p1}m 320 0 l 344 0 24 860 0 860
+Dialogue: 10,0:00:25.87,0:00:26.13,Type,,0,0,0,,{\an7\move(-650,110,2110,110)\1c&H4B30FF&\p1}m 320 0 l 430 0 110 860 0 860
+Dialogue: 10,0:00:25.87,0:00:26.13,Type,,0,0,0,,{\an7\move(-720,110,2040,110)\1c&H4B30FF&\p1}m 320 0 l 363 0 43 860 0 860
+Dialogue: 1,0:00:26.20,0:00:29.86,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:26.20,0:00:29.86,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:26.20,0:00:29.86,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:26.25,0:00:29.86,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}SRBIJAVOZ    /    SERIES 413
+Dialogue: 5,0:00:26.30,0:00:29.86,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}STADLER FLIRT 3
+Dialogue: 1,0:00:31.57,0:00:33.93,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:31.57,0:00:33.93,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:31.57,0:00:33.93,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:31.62,0:00:33.93,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}TOP SPEED
+Dialogue: 5,0:00:31.67,0:00:33.93,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}160 KM/H
+Dialogue: 1,0:00:34.10,0:00:37.89,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:34.10,0:00:37.89,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:34.10,0:00:37.89,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:34.15,0:00:37.89,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}77.1 METRES LONG
+Dialogue: 5,0:00:34.20,0:00:37.89,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}FOUR CARRIAGES
+Dialogue: 1,0:00:38.00,0:00:41.90,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:38.00,0:00:41.90,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:38.00,0:00:41.90,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:38.05,0:00:41.90,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}MONZA    /    PRIMA VARIANTE
+Dialogue: 5,0:00:38.10,0:00:41.90,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}39° OF ARTICULATION
+Dialogue: 1,0:00:42.00,0:00:44.93,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:42.00,0:00:44.93,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:42.00,0:00:44.93,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:42.05,0:00:44.93,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}FIVE BOGIES
+Dialogue: 5,0:00:42.10,0:00:44.93,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}TEN WHEELSETS
+Dialogue: 1,0:00:45.00,0:00:47.96,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:00:45.00,0:00:47.96,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:45.00,0:00:47.96,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:45.05,0:00:47.96,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}BUILT ON THE RACING LINE
+Dialogue: 5,0:00:45.10,0:00:47.96,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}RAILS AND SLEEPERS
+Dialogue: 10,0:00:47.87,0:00:48.13,Type,,0,0,0,,{\an7\move(-510,110,2250,110)\1c&HF3F7F6&\p1}m 320 0 l 344 0 24 860 0 860
+Dialogue: 10,0:00:47.87,0:00:48.13,Type,,0,0,0,,{\an7\move(-650,110,2110,110)\1c&H4B30FF&\p1}m 320 0 l 430 0 110 860 0 860
+Dialogue: 10,0:00:47.87,0:00:48.13,Type,,0,0,0,,{\an7\move(-720,110,2040,110)\1c&H4B30FF&\p1}m 320 0 l 363 0 43 860 0 860
+Dialogue: 1,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(-360,0)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1190 0 1190 350 0 350
+Dialogue: 1,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(-260,645)\1c&H170D07&\alpha&H46&\blur120\clip(0,110,1920,970)\p1}m 0 0 l 818 0 818 485 0 485
+Dialogue: 4,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(104,190)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(121,190)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an4\pos(173,205)\fnInter\b800\fs38\fsp4\1c&HF3F7F6&\shad2}TAKE THE CONTROLS
+Dialogue: 5,0:00:48.00,0:00:48.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.3
+Dialogue: 5,0:00:48.10,0:00:48.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.5
+Dialogue: 5,0:00:48.20,0:00:48.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.7
+Dialogue: 5,0:00:48.30,0:00:48.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.9
+Dialogue: 5,0:00:48.40,0:00:48.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.1
+Dialogue: 5,0:00:48.50,0:00:48.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.2
+Dialogue: 5,0:00:48.60,0:00:48.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.4
+Dialogue: 5,0:00:48.70,0:00:48.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.6
+Dialogue: 5,0:00:48.80,0:00:48.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.8
+Dialogue: 5,0:00:48.90,0:00:49.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.0
+Dialogue: 5,0:00:49.00,0:00:49.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.2
+Dialogue: 5,0:00:49.10,0:00:49.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.4
+Dialogue: 5,0:00:49.20,0:00:49.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.5
+Dialogue: 5,0:00:49.30,0:00:49.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.7
+Dialogue: 5,0:00:49.40,0:00:49.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.9
+Dialogue: 5,0:00:49.50,0:00:49.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.1
+Dialogue: 5,0:00:49.60,0:00:49.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.3
+Dialogue: 5,0:00:49.70,0:00:49.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.5
+Dialogue: 5,0:00:49.80,0:00:49.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.7
+Dialogue: 5,0:00:49.90,0:00:50.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.9
+Dialogue: 5,0:00:50.00,0:00:50.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.1
+Dialogue: 5,0:00:50.10,0:00:50.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.3
+Dialogue: 5,0:00:50.20,0:00:50.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.5
+Dialogue: 5,0:00:50.30,0:00:50.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.7
+Dialogue: 5,0:00:50.40,0:00:50.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.9
+Dialogue: 5,0:00:50.50,0:00:50.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.0
+Dialogue: 5,0:00:50.60,0:00:50.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.3
+Dialogue: 5,0:00:50.70,0:00:50.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.5
+Dialogue: 5,0:00:50.80,0:00:50.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.6
+Dialogue: 5,0:00:50.90,0:00:51.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.9
+Dialogue: 5,0:00:51.00,0:00:51.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.1
+Dialogue: 5,0:00:51.10,0:00:51.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.20,0:00:51.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.30,0:00:51.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.40,0:00:51.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.50,0:00:51.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.60,0:00:51.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.70,0:00:51.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.80,0:00:51.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:51.90,0:00:52.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.00,0:00:52.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.10,0:00:52.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.20,0:00:52.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.30,0:00:52.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.40,0:00:52.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.50,0:00:52.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.60,0:00:52.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.70,0:00:52.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.80,0:00:52.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:52.90,0:00:53.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:53.00,0:00:53.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}119.0
+Dialogue: 5,0:00:53.10,0:00:53.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.7
+Dialogue: 5,0:00:53.20,0:00:53.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.4
+Dialogue: 5,0:00:53.30,0:00:53.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}118.1
+Dialogue: 5,0:00:53.40,0:00:53.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.8
+Dialogue: 5,0:00:53.50,0:00:53.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.5
+Dialogue: 5,0:00:53.60,0:00:53.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}117.2
+Dialogue: 5,0:00:53.70,0:00:53.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.9
+Dialogue: 5,0:00:53.80,0:00:53.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.6
+Dialogue: 5,0:00:53.90,0:00:54.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.3
+Dialogue: 5,0:00:54.00,0:00:54.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}116.0
+Dialogue: 5,0:00:54.10,0:00:54.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.7
+Dialogue: 5,0:00:54.20,0:00:54.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.4
+Dialogue: 5,0:00:54.30,0:00:54.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}115.1
+Dialogue: 5,0:00:54.40,0:00:54.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.8
+Dialogue: 5,0:00:54.50,0:00:54.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.5
+Dialogue: 5,0:00:54.60,0:00:54.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.2
+Dialogue: 5,0:00:54.70,0:00:54.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}114.0
+Dialogue: 5,0:00:54.80,0:00:54.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.6
+Dialogue: 5,0:00:54.90,0:00:55.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.4
+Dialogue: 5,0:00:55.00,0:00:55.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}113.1
+Dialogue: 5,0:00:55.10,0:00:55.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}112.6
+Dialogue: 5,0:00:55.20,0:00:55.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}112.3
+Dialogue: 5,0:00:55.30,0:00:55.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}111.8
+Dialogue: 5,0:00:55.40,0:00:55.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}111.4
+Dialogue: 5,0:00:55.50,0:00:55.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}111.0
+Dialogue: 5,0:00:55.60,0:00:55.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}110.6
+Dialogue: 5,0:00:55.70,0:00:55.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}110.2
+Dialogue: 5,0:00:55.80,0:00:55.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}109.8
+Dialogue: 5,0:00:55.90,0:00:56.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}109.4
+Dialogue: 5,0:00:56.00,0:00:56.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}109.0
+Dialogue: 5,0:00:56.10,0:00:56.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}108.5
+Dialogue: 5,0:00:56.20,0:00:56.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}108.1
+Dialogue: 5,0:00:56.30,0:00:56.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}107.7
+Dialogue: 5,0:00:56.40,0:00:56.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}107.3
+Dialogue: 5,0:00:56.50,0:00:56.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}106.9
+Dialogue: 5,0:00:56.60,0:00:56.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}106.5
+Dialogue: 5,0:00:56.70,0:00:56.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}106.0
+Dialogue: 5,0:00:56.80,0:00:56.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}105.6
+Dialogue: 5,0:00:56.90,0:00:57.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}105.2
+Dialogue: 5,0:00:57.00,0:00:57.10,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}104.8
+Dialogue: 5,0:00:57.10,0:00:57.20,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}104.4
+Dialogue: 5,0:00:57.20,0:00:57.30,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}104.0
+Dialogue: 5,0:00:57.30,0:00:57.40,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}103.5
+Dialogue: 5,0:00:57.40,0:00:57.50,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}103.1
+Dialogue: 5,0:00:57.50,0:00:57.60,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}102.7
+Dialogue: 5,0:00:57.60,0:00:57.70,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}102.2
+Dialogue: 5,0:00:57.70,0:00:57.80,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}101.9
+Dialogue: 5,0:00:57.80,0:00:57.90,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}101.4
+Dialogue: 5,0:00:57.90,0:00:58.00,Type,,0,0,0,,{\an5\pos(238,712)\fnInter Display\b900\i1\fs102\fsp-2\1c&HF3F7F6&\shad2}101.0
+Dialogue: 5,0:00:48.00,0:00:58.00,Type,,0,0,0,,{\an4\pos(388,727)\fnInter\b800\fs34\fsp2\1c&HF3F7F6&\shad2}KM/H
+Dialogue: 5,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an4\pos(110,830)\fnInter\b800\fs39\fsp3\1c&HF3F7F6&\fad(60,40)\shad3}POWER  4
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(110,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(150,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(190,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(230,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(270,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(310,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(350,775)\1c&HF3F7F6&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(390,775)\1c&HF3F7F6&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(430,775)\1c&HF3F7F6&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:48.00,0:00:51.00,Type,,0,0,0,,{\an7\pos(470,775)\1c&HF3F7F6&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 5,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an4\pos(110,830)\fnInter\b800\fs39\fsp3\1c&HF3F7F6&\fad(60,40)\shad3}COAST
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(110,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(150,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(190,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(230,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(270,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(310,775)\1c&HF3F7F6&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(350,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(390,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(430,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:51.00,0:00:53.00,Type,,0,0,0,,{\an7\pos(470,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 5,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an4\pos(110,830)\fnInter\b800\fs39\fsp3\1c&HF3F7F6&\fad(60,40)\shad3}BRAKE  4
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(110,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(150,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(190,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(230,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(270,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(310,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(350,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(390,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(430,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:53.00,0:00:55.00,Type,,0,0,0,,{\an7\pos(470,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 5,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an4\pos(110,830)\fnInter\b800\fs39\fsp3\1c&HF3F7F6&\fad(60,40)\shad3}EMERGENCY BRAKE
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(110,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(150,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(190,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(230,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(270,775)\1c&H4B30FF&\alpha&H00&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(310,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(350,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(390,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(430,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 4,0:00:55.00,0:00:58.00,Type,,0,0,0,,{\an7\pos(470,775)\1c&H2A1E11&\alpha&H2A&\p1}m 5 0 l 38 0 33 12 0 12
+Dialogue: 5,0:00:48.15,0:00:52.90,Type,,0,0,0,,{\an5\pos(960,1016)\fnInter\b800\fs38\fsp4\1c&HF3F7F6&\fad(150,180)}4 POWER NOTCHES    /    4 BRAKE NOTCHES
+Dialogue: 5,0:00:53.05,0:00:57.85,Type,,0,0,0,,{\an5\pos(960,1016)\fnInter\b800\fs38\fsp4\1c&HF3F7F6&\fad(150,180)}AUTO-STOP ON OPEN ROUTES
+Dialogue: 10,0:00:57.87,0:00:58.13,Type,,0,0,0,,{\an7\move(-510,110,2250,110)\1c&HF3F7F6&\p1}m 320 0 l 344 0 24 860 0 860
+Dialogue: 10,0:00:57.87,0:00:58.13,Type,,0,0,0,,{\an7\move(-650,110,2110,110)\1c&H4B30FF&\p1}m 320 0 l 430 0 110 860 0 860
+Dialogue: 10,0:00:57.87,0:00:58.13,Type,,0,0,0,,{\an7\move(-720,110,2040,110)\1c&H4B30FF&\p1}m 320 0 l 363 0 43 860 0 860
+Dialogue: 4,0:00:58.00,0:00:59.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:58.00,0:00:59.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:58.00,0:00:59.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}01   /   FRONT
+Dialogue: 4,0:00:59.00,0:01:00.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:00:59.00,0:01:00.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:00:59.00,0:01:00.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}02   /   CAB
+Dialogue: 4,0:01:00.00,0:01:01.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:01:00.00,0:01:01.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:01:00.00,0:01:01.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}03   /   CHASE
+Dialogue: 4,0:01:01.00,0:01:02.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:01:01.00,0:01:02.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:01:01.00,0:01:02.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}04   /   OVERVIEW
+Dialogue: 4,0:01:02.00,0:01:03.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:01:02.00,0:01:03.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:01:02.00,0:01:03.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}05   /   WHEELS
+Dialogue: 4,0:01:03.00,0:01:04.00,Type,,0,0,0,,{\an7\pos(106,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:01:03.00,0:01:04.00,Type,,0,0,0,,{\an7\pos(123,999)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:01:03.00,0:01:04.00,Type,,0,0,0,,{\an4\pos(180,1015)\fnInter\b800\fs38\fsp3\1c&HF3F7F6&\fad(45,30)}06   /   PURSUIT
+Dialogue: 5,0:00:58.00,0:01:04.00,Type,,0,0,0,,{\an6\pos(1815,1015)\fnInter\b800\fs36\fsp4\1c&HF3F7F6&}SIX CAMERA VIEWS
+Dialogue: 1,0:01:04.00,0:01:05.98,Type,,0,0,0,,{\an7\pos(-360,766)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1310 0 1310 350 0 350
+Dialogue: 4,0:01:04.00,0:01:05.98,Type,,0,0,0,,{\an7\pos(110,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 20 0 10 30 0 30
+Dialogue: 4,0:01:04.00,0:01:05.98,Type,,0,0,0,,{\an7\pos(127,756)\1c&H4B30FF&\alpha&H00&\fad(65,90)\p1}m 10 0 l 36 0 26 30 0 30
+Dialogue: 5,0:01:04.05,0:01:05.98,Type,,0,0,0,,{\an4\pos(181,771)\fnInter\b800\fs34\fsp4\1c&HF3F7F6&\fad(90,110)\shad2}OFFLINE RACE
+Dialogue: 5,0:01:04.10,0:01:05.98,Type,,0,0,0,,{\an4\pos(105,841)\fnInter Display\b900\i1\fs95\fsp-2\1c&HF3F7F6&\fscx115\blur8\t(0,210,0.4,\fscx100\blur0)\fad(65,120)\shad3}CHASE THE GRID
+Dialogue: 5,0:01:06.00,0:01:12.00,Type,,0,0,0,,{\an5\pos(960,1016)\fnInter\b800\fs40\fsp6\1c&HF3F7F6&}ONE-WAY COLLISIONS
+Dialogue: 1,0:01:06.00,0:01:08.00,Type,,0,0,0,,{\an7\pos(-360,0)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1190 0 1190 350 0 350
+Dialogue: 5,0:01:06.00,0:01:07.87,Type,,0,0,0,,{\an4\pos(96,198)\fnInter Display\b900\i1\fs104\fsp-2\1c&HF3F7F6&\fscx120\fscy120\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(32,70)\shad3}26 CARS.
+Dialogue: 1,0:01:08.00,0:01:10.00,Type,,0,0,0,,{\an7\pos(-360,0)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1190 0 1190 350 0 350
+Dialogue: 5,0:01:08.00,0:01:09.87,Type,,0,0,0,,{\an4\pos(96,198)\fnInter Display\b900\i1\fs104\fsp-2\1c&HF3F7F6&\fscx120\fscy120\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(32,70)\shad3}26 HITS.
+Dialogue: 1,0:01:10.00,0:01:12.00,Type,,0,0,0,,{\an7\pos(-360,0)\1c&H170D07&\alpha&H16&\blur123\clip(0,110,1920,970)\fad(100,135)\p1}m 0 0 l 1190 0 1190 350 0 350
+Dialogue: 5,0:01:10.00,0:01:11.87,Type,,0,0,0,,{\an4\pos(96,198)\fnInter Display\b900\i1\fs104\fsp-2\1c&HF3F7F6&\fscx120\fscy120\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(32,70)\shad3}RIGHT ON TIME.
+Dialogue: 10,0:01:13.87,0:01:14.13,Type,,0,0,0,,{\an7\move(-510,110,2250,110)\1c&HF3F7F6&\p1}m 320 0 l 344 0 24 860 0 860
+Dialogue: 10,0:01:13.87,0:01:14.13,Type,,0,0,0,,{\an7\move(-650,110,2110,110)\1c&H4B30FF&\p1}m 320 0 l 430 0 110 860 0 860
+Dialogue: 10,0:01:13.87,0:01:14.13,Type,,0,0,0,,{\an7\move(-720,110,2040,110)\1c&H4B30FF&\p1}m 320 0 l 363 0 43 860 0 860
+Dialogue: 5,0:01:14.00,0:01:19.76,Type,,0,0,0,,{\an5\pos(960,512)\fnInter Display\b900\i1\fs219\fsp-3\1c&HF3F7F6&\fscx130\fscy130\blur6\t(0,150,0.42,\blur0\fscx100\fscy100)\fad(60,540)}ASSETTO {\1c&H4B30FF&}TRENO
+Dialogue: 5,0:01:14.45,0:01:19.55,Type,,0,0,0,,{\an5\pos(960,670)\fnInter\b800\fs54\fsp4\1c&HF3F7F6&\fad(220,420)}A Lošmi project
+Dialogue: 5,0:01:16.00,0:01:19.35,Type,,0,0,0,,{\an5\pos(960,803)\fnInter\b800\fs39\fsp4\1c&HD7CCC1&\fad(220,400)}AN ASSETTO CORSA MOD
